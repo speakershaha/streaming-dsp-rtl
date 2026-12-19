@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to decimate after a dropped ADC sample</title>
+<desc id="desc">Signed outputs after a gap, mixed-stream losses and dropped IDs for two second-stall positions.</desc>
+<rect width="960" height="410" rx="16" fill="#f6f9fa"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="30" y="38" fill="#102d40" font-size="26" font-weight="700" text-anchor="start">After a missing sample</text>
+<text x="30" y="65" fill="#475d6d" font-size="17" font-weight="400" text-anchor="start">Five stalled clocks, then 40 zero inputs</text>
+<text x="32" y="108" fill="#b64423" font-size="21" font-weight="700" text-anchor="start">Pair   31,056 peak</text>
+<path d="M96 285.0 L551 285.0" stroke="#ccdade" stroke-width="1"/>
+<text x="80" y="290.0" fill="#475d6d" font-size="15" font-weight="400" text-anchor="end">0</text>
+<path d="M96 217.5 L551 217.5" stroke="#ccdade" stroke-width="1"/>
+<text x="80" y="222.5" fill="#475d6d" font-size="15" font-weight="400" text-anchor="end">16,000</text>
+<path d="M96 150.0 L551 150.0" stroke="#ccdade" stroke-width="1"/>
+<text x="80" y="155.0" fill="#475d6d" font-size="15" font-weight="400" text-anchor="end">32,000</text>
+<text x="96.0" y="327" fill="#475d6d" font-size="15" font-weight="400" text-anchor="middle">7</text>
+<text x="201.0" y="327" fill="#475d6d" font-size="15" font-weight="400" text-anchor="middle">16</text>
+<text x="317.66666666666663" y="327" fill="#475d6d" font-size="15" font-weight="400" text-anchor="middle">26</text>
+<text x="434.3333333333333" y="327" fill="#475d6d" font-size="15" font-weight="400" text-anchor="middle">36</text>
+<text x="551.0" y="327" fill="#475d6d" font-size="15" font-weight="400" text-anchor="middle">46</text>
+<polyline points="107.67,286.65 131.00,281.29 154.33,293.60 177.67,188.48 201.00,153.98 224.33,153.98 247.67,251.76 271.00,293.60 294.33,281.29 317.67,286.65 341.00,284.33 364.33,285.23 387.67,284.95 411.00,285.00 434.33,285.00 457.67,285.00 481.00,285.00 504.33,285.00 527.67,285.00 551.00,285.00" fill="none" stroke="#b64423" stroke-width="3"/>
+<circle cx="107.67" cy="286.65" r="3.4" fill="#b64423"/>
+<circle cx="131.00" cy="281.29" r="3.4" fill="#b64423"/>
+<circle cx="154.33" cy="293.60" r="3.4" fill="#b64423"/>
+<circle cx="177.67" cy="188.48" r="3.4" fill="#b64423"/>
+<circle cx="201.00" cy="153.98" r="3.4" fill="#b64423"/>
+<circle cx="224.33" cy="153.98" r="3.4" fill="#b64423"/>
+<circle cx="247.67" cy="251.76" r="3.4" fill="#b64423"/>
+<circle cx="271.00" cy="293.60" r="3.4" fill="#b64423"/>
+<circle cx="294.33" cy="281.29" r="3.4" fill="#b64423"/>
+<circle cx="317.67" cy="286.65" r="3.4" fill="#b64423"/>
+<circle cx="341.00" cy="284.33" r="3.4" fill="#b64423"/>
+<circle cx="364.33" cy="285.23" r="3.4" fill="#b64423"/>
+<circle cx="387.67" cy="284.95" r="3.4" fill="#b64423"/>
+<circle cx="411.00" cy="285.00" r="3.4" fill="#b64423"/>
+<circle cx="434.33" cy="285.00" r="3.4" fill="#b64423"/>
+<circle cx="457.67" cy="285.00" r="3.4" fill="#b64423"/>
+<circle cx="481.00" cy="285.00" r="3.4" fill="#b64423"/>
+<circle cx="504.33" cy="285.00" r="3.4" fill="#b64423"/>
+<circle cx="527.67" cy="285.00" r="3.4" fill="#b64423"/>
+<circle cx="551.00" cy="285.00" r="3.4" fill="#b64423"/>
+<text x="282" y="108" fill="#006b70" font-size="21" font-weight="700" text-anchor="start">Align   0 peak</text>
+<polyline points="96.00,285.00 119.33,285.00 142.67,285.00 166.00,285.00 189.33,285.00 212.67,285.00 236.00,285.00 259.33,285.00 282.67,285.00 306.00,285.00 329.33,285.00 352.67,285.00 376.00,285.00 399.33,285.00 422.67,285.00 446.00,285.00 469.33,285.00 492.67,285.00 516.00,285.00 539.33,285.00" fill="none" stroke="#006b70" stroke-width="3"/>
+<circle cx="96.00" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="119.33" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="142.67" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="166.00" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="189.33" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="212.67" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="236.00" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="259.33" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="282.67" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="306.00" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="329.33" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="352.67" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="376.00" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="399.33" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="422.67" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="446.00" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="469.33" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="492.67" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="516.00" cy="285.00" r="3.4" fill="#006b70"/>
+<circle cx="539.33" cy="285.00" r="3.4" fill="#006b70"/>
+<text x="324" y="354" fill="#475d6d" font-size="16" font-weight="400" text-anchor="middle">Source index at output</text>
+<text x="31" y="389" fill="#475d6d" font-size="16" font-weight="400" text-anchor="start">Signed output codes. Dots mark delivered samples.</text>
+<path d="M585 25 L585 385" stroke="#ccdade" stroke-width="1"/>
+<text x="615" y="39" fill="#102d40" font-size="23" font-weight="700" text-anchor="start">Mixed traffic</text>
+<text x="615" y="67" fill="#475d6d" font-size="17" font-weight="400" text-anchor="start">Dropped out of 1,785 arrivals</text>
+<text x="615" y="108" fill="#b64423" font-size="17" font-weight="700" text-anchor="start">Pair</text>
+<path d="M681 102 L864 102" stroke="#b64423" stroke-width="14"/>
+<text x="927" y="108" fill="#102d40" font-size="19" font-weight="700" text-anchor="end">183</text>
+<text x="615" y="148" fill="#006b70" font-size="17" font-weight="700" text-anchor="start">Align</text>
+<path d="M681 142 L874 142" stroke="#006b70" stroke-width="14"/>
+<text x="927" y="148" fill="#102d40" font-size="19" font-weight="700" text-anchor="end">193</text>
+<path d="M615 179 L929 179" stroke="#ccdade" stroke-width="1"/>
+<text x="615" y="217" fill="#102d40" font-size="21" font-weight="700" text-anchor="start">One more stalled clock</text>
+<text x="615" y="246" fill="#475d6d" font-size="16" font-weight="400" text-anchor="start">Dropped source indices</text>
+<text x="615" y="285" fill="#475d6d" font-size="17" font-weight="700" text-anchor="start">Stall at</text>
+<text x="740" y="285" fill="#b64423" font-size="17" font-weight="700" text-anchor="start">Pair</text>
+<text x="844" y="285" fill="#006b70" font-size="17" font-weight="700" text-anchor="start">Align</text>
+<path d="M615 299 L927 299" stroke="#ccdade" stroke-width="1"/>
+<text x="615" y="325" fill="#102d40" font-size="18" font-weight="400" text-anchor="start">12</text>
+<text x="740" y="325" fill="#102d40" font-size="18" font-weight="400" text-anchor="start">6</text>
+<text x="844" y="325" fill="#102d40" font-size="18" font-weight="700" text-anchor="start">6, 12</text>
+<path d="M615 341 L927 341" stroke="#ccdade" stroke-width="1"/>
+<text x="615" y="367" fill="#102d40" font-size="18" font-weight="400" text-anchor="start">13</text>
+<text x="740" y="367" fill="#102d40" font-size="18" font-weight="700" text-anchor="start">6, 13</text>
+<text x="844" y="367" fill="#102d40" font-size="18" font-weight="400" text-anchor="start">6</text>
+</g></svg>
