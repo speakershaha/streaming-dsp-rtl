@@ -43,6 +43,11 @@ python -B sim/check.py --synth
 - To see a failure, run `python -B sim/check.py --fault cut`. Expect exit 1 at gap edge 13 on `m_data`, expected 0, observed −391. Only a temporary copy changes. Exit 0 means success, 1 means a check or runtime failed, 2 means invalid arguments.
 - `python -B sim/check.py --refresh` regenerates [the figure](sim/figure.py) and CSV from a passing local simulation. Review the differences before accepting a refresh. Input generation, exact case scope and integration notes are in the [contract](docs/contract.md).
 
+## Follow a missing sample through the receiver
+
+- [Lock-in measurement lab](https://github.com/speakershaha/lockin-measurement-lab) follows a gap flag through a 1,024-slot measurement and a host readout. Here Align clears the FIR history. There, a separate handshake record can suppress a plausible but incomplete phase reading. See the [lock-in walkthrough](https://speakershaha.github.io/lockin/).
+- [OFDM receiver lab](https://github.com/speakershaha/ofdm-receiver-lab) keeps the training sequence and removes the payload. Compare the receiver's acceptance decision with its bit errors, just as the output count here needs a source index to reveal a phase slip.
+
 ## Evidence and scope
 
 Local CPU runs used CPython 3.12.16, [Icarus Verilog](https://github.com/steveicarus/iverilog) 13.0 and [Yosys](https://github.com/YosysHQ/yosys) 0.66 on Windows. The tools are separate dependencies. All inputs are synthetic. The RTL, scripts and documentation were generated with AI assistance, and the AI agent ran the local checks. Independent reproduction by the project owner is pending. No physical ADC measurements, board tests, place and route, timing closure or formal proof are claimed.
