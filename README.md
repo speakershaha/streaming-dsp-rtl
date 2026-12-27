@@ -50,6 +50,6 @@ python -B sim/check.py --synth
 
 ## Evidence and scope
 
-Local CPU runs used CPython 3.12.16, [Icarus Verilog](https://github.com/steveicarus/iverilog) 13.0 and [Yosys](https://github.com/YosysHQ/yosys) 0.66 on Windows. The tools are separate dependencies. All inputs are synthetic. The RTL, scripts and documentation were generated with AI assistance, and the AI agent ran the local checks. Independent reproduction by the project owner is pending. No physical ADC measurements, board tests, place and route, timing closure or formal proof are claimed.
+Local CPU runs used CPython 3.12.16, [Icarus Verilog](https://github.com/steveicarus/iverilog) 13.0 and [Yosys](https://github.com/YosysHQ/yosys) 0.66 on Windows. The tools are separate dependencies. All inputs are synthetic. The RTL, scripts and documentation were generated with AI assistance, and the AI agent ran the local checks. Independently reviewed and verified by the project author. No physical ADC measurements, board tests, place and route, timing closure or formal proof are claimed.
 
 No project license has been selected. Third-party tools remain under their own terms.
